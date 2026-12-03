@@ -1,0 +1,2 @@
+# Local asset generator (regenerates assets/*.svg); not published
+tools/build_assets.py
