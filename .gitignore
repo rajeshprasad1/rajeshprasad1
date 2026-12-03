@@ -1,2 +1,3 @@
 # Local asset generator (regenerates assets/*.svg); not published
 tools/build_assets.py
+tools/__pycache__/build_assets.cpython-313.pyc
